@@ -1,0 +1,21 @@
+type,registration_number,capacity,active,last_mileage,name,license_number,phone,address,lat,lng,order,route,stop
+bus,KA01MX1234,45,TRUE,12500,,,,,,,,,
+bus,KA01MY5678,52,TRUE,15000,,,,,,,,,
+bus,KA01MZ9012,40,TRUE,8900,,,,,,,,,
+driver,,,,,John Doe,DL98765432,9876543210,,,,,
+driver,,,,,Alice Smith,DL12345678,9988776655,,,,,
+driver,,,,,Bob Wilson,DL45678901,8877665544,,,,,
+stop,,,,,Main Bus Station,,,12 MG Road,12.9716,77.5946,,
+stop,,,,,Tech Park Stop,,,Electronic City,12.8458,77.6692,,
+stop,,,,,Airport Terminal,,,KIAL Road,13.1989,77.7068,,
+stop,,,,,Metro Junction,,,MG Road Metro,12.9767,77.5713,,
+route,,,,,,,,,,,Route A,
+route,,,,,,,,,,,Route B,
+route,,,,,,,,,,,Airport Express,
+route_stop,,,,,,,,,,, ,1,Route A,Main Bus Station
+route_stop,,,,,,,,,,, ,2,Route A,Tech Park Stop
+route_stop,,,,,,,,,,, ,3,Route A,Metro Junction
+route_stop,,,,,,,,,,, ,1,Route B,Main Bus Station
+route_stop,,,,,,,,,,, ,2,Route B,Metro Junction
+route_stop,,,,,,,,,,, ,1,Airport Express,Main Bus Station
+route_stop,,,,,,,,,,, ,2,Airport Express,Airport Terminal
